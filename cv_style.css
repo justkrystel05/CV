@@ -1,0 +1,62 @@
+body {
+  font-family: 'Arial', sans-serif;
+  background: #f4f4f4;
+  padding: 20px;
+}
+
+.cv {
+  max-width: 850px;
+  margin: auto;
+  display: grid;
+  grid-template-columns: 30% 70%;
+  background: white;
+  box-shadow: 0 0 15px rgba(0,0,0,0.2);
+  min-height: 100vh;
+}
+
+.left {
+  background: #222;
+  color: #fff;
+  padding: 25px;
+}
+
+.left h2 {
+  border-bottom: 1px solid #fff;
+  padding-bottom: 5px;
+  margin-top: 20px;
+}
+
+.profile-pic {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  display: block;
+  margin: auto 0 15px;
+  object-fit: cover;
+}
+
+.right {
+  padding: 25px;
+}
+
+.right h1 {
+  font-size: 28px;
+  margin-bottom: 5px;
+}
+
+.position {
+  color: #555;
+  font-style: italic;
+}
+
+.section {
+  margin-top: 25px;
+  text-align: justify;
+}
+
+.section h2 {
+  color: #000;
+  border-bottom: 2px solid #000;
+  padding-bottom: 5px;
+  margin-bottom: 10px;
+}
